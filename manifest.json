@@ -1,0 +1,16 @@
+{
+    "name": "AviMetric PC Pro",
+    "short_name": "AviMetric_PC_Pro",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#e65100",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
